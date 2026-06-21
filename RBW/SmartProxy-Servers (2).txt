@@ -1,0 +1,2 @@
+[SmartProxy Servers]
+geo.iproyal.com:12321 [HTTP] [Server 1] [WnMDlMIZ7pN2AHsB] [lqjbpG8fKOd67NuI_country-gb_city-leicester]

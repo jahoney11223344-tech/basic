@@ -1,0 +1,72 @@
+Michael@rbw.systems
+GolfHotel999!
+
+1 028 341 006
+Cxzcxz@321
+
+
+"start": "git describe --tags $(git rev-list --tags --max-count=1) > public/version.txt && craco start",
+
+"start": "git describe --tags --abbrev=0 > public/version.txt && craco start",
+
+
+node version: 16.20.2
+
+
+git submodule update --init --recursive
+
+git add src/common
+git commit -m "Update submodule pointer"
+git push
+
+
+🔺mobile
+
+https://localhost:3000/?deviceid=RBWLITEA
+
+first should run: npm run cms or sc
+
+npm install --legacy-peer-deps
+
+
+git tag -a uat-rc-v6.1.7.3 -m "UAT release v6.1.7.3"
+git push origin uat-rc-v6.1.7.3
+
+https://uat.guardian-cms.com/
+
+https://dev-mobile.guardian-cms.com/?deviceid=RBWLITEA
+
+
+uat-rc-v6.2.0.4
+guardian-cms-ui_uat-rc-v6.2.0.4
+
+uat-rc-v6.2.0.4
+guardian-mobile-ui_uat-rc-v6.2.0.4
+
+https://81.133.71.211:12443/index.html   (you can use this when face the invalid ID issue)
+
+
+Test urls
+
+https://dev.guardian-cms.com/dashboard
+https://uat.guardian-cms.com/
+
+https://uat-mobile-sc.guardian-cms.com/
+
+
+https://dev-mobile.guardian-cms.com/?deviceid=RBWLITEA
+https://uat-mobile.guardian-cms.com/?deviceid=testop
+
+Version Management
+△CMS
+uat-rc-v6.2.1.5
+guardian-cms-ui_uat-rc-v6.2.1.5
+△Mobile
+uat-rc-v6.2.1.5
+guardian-mobile-ui_uat-rc-v6.2.1.5
+Common
+uat-rc-v6.2.1.5
+guardian-mobile-ui_uat-rc-v6.2.1.5
+Tag
+git tag -a uat-rc-v6.2.1.5 -m "UAT release v6.2.1.5"
+git push origin uat-rc-v6.2.1.5
